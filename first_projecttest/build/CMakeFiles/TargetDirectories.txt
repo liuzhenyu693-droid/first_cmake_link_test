@@ -1,0 +1,8 @@
+/home/stake/workspace/first_projecttest/build/CMakeFiles/edit_cache.dir
+/home/stake/workspace/first_projecttest/build/CMakeFiles/rebuild_cache.dir
+/home/stake/workspace/first_projecttest/build/projecttest_A/CMakeFiles/math_plus.dir
+/home/stake/workspace/first_projecttest/build/projecttest_A/CMakeFiles/edit_cache.dir
+/home/stake/workspace/first_projecttest/build/projecttest_A/CMakeFiles/rebuild_cache.dir
+/home/stake/workspace/first_projecttest/build/projecttest_B/CMakeFiles/linktest.dir
+/home/stake/workspace/first_projecttest/build/projecttest_B/CMakeFiles/edit_cache.dir
+/home/stake/workspace/first_projecttest/build/projecttest_B/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmath_plus.a CMakeFiles/math_plus.dir/math_plus.cpp.o
+/usr/bin/ranlib libmath_plus.a
