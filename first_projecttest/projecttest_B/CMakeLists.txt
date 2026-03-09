@@ -3,4 +3,4 @@ project(firstlink)
 
 add_executable(linktest maintest.cpp)
 
-target_link_libraries(linktest PRIVATE mathplus::math_plus)
+target_link_libraries(linktest PRIVATE math_plus)

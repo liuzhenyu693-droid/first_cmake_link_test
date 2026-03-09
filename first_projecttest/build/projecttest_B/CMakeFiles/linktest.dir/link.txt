@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/linktest.dir/maintest.cpp.o -o linktest  -lmathplus::math_plus 
